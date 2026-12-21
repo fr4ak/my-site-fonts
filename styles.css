@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'Old Soviet';
+  src: url('https://raw.githubusercontent.com/fr4ak/my-site-fonts/main/Old-Soviet.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ExposureCTwo';
+  src: url('https://raw.githubusercontent.com/fr4ak/my-site-fonts/main/exposurectwo.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
